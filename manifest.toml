@@ -1,0 +1,29 @@
+[plugin]
+id = "com.tanca.currency"
+name = "汇率换算"
+version = "0.1.0"
+description = "实时汇率换算：搜索框输入 汇率 / hl / fx 选中本插件进入面板，多币种同时换算，任一币种填金额其余自动跟随，可自定义展示币种，面板打开时每分钟自动刷新"
+author = "TanCan1998"
+# 面板形态：触发词作为候选关键字，选中（Enter）后接管搜索窗
+mode = "panel"
+triggerKeywords = ["汇率", "hl", "fx", "currency", "exchange"]
+# 一条用户可直接照拄的完整输入（设置页展示用）
+triggerExample = "汇率"
+supportedOs = ["windows", "macos", "linux"]
+priority = 100
+
+[runtime]
+command = "bin/zerolaunch-plugin-currency.exe"
+args = []
+startupTimeout = 10
+autoRestart = true
+maxRestart = 3
+
+[components]
+provides = ["plugin"]
+
+[ui]
+panelEntry = "ui/panel.mjs"
+
+[icon]
+path = "icon.svg"

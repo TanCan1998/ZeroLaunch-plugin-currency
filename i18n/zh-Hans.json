@@ -1,0 +1,40 @@
+{
+  "name": "汇率换算",
+  "description": "实时汇率换算：多币种面板，任一币种填金额其余自动换算，可自定义展示币种，面板打开时每分钟自动刷新",
+  "groups": {
+    "basic": "基础设置",
+    "refresh": "刷新"
+  },
+  "fields": {
+    "currencies": {
+      "label": "展示币种",
+      "desc": "面板里同时显示并互相换算的币种（第一项为默认基准）",
+      "note": "最多 12 项；面板里也能临时增删，长期生效请在这里勾选"
+    },
+    "refresh": {
+      "label": "自动刷新",
+      "desc": "面板打开期间按周期拉取最新汇率"
+    },
+    "interval": {
+      "label": "刷新周期（秒）",
+      "desc": "自动刷新间隔，默认 60 秒",
+      "note": "Yahoo 实时行情为分钟级；其余兜底数据源为日更，刷新只更新拿得到的最新价"
+    }
+  },
+  "sourceUnknown": "数据源未知",
+  "panelTitle": "汇率换算",
+  "panelRetry": "重试",
+  "panelAdd": "添加币种",
+  "panelReset": "恢复设置币种",
+  "panelRefresh": "刷新",
+  "panelEmpty": "没有可换算的币种，请在插件设置里勾选",
+  "panelLoading": "正在获取汇率…",  "panelPlaceholder": "0",
+  "panelRemove": "移除该币种（仅本次）",
+  "panelNoRate": "暂无该币种汇率",
+  "panelBase": "基准货币：其他行按此金额换算",
+  "panelLive": "实时",
+  "panelUpdated": "更新于 {time}",
+  "panelRefreshFailed": "刷新失败：{message}",
+  "panelHintMain": "在任一币种填入金额，其余币种自动换算；带「实时」标记的取自 Yahoo 行情",
+  "panelHintExit": "退出"
+}

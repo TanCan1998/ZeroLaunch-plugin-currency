@@ -1,0 +1,24 @@
+[package]
+name = "zerolaunch-plugin-currency"
+version = "0.1.0"
+edition = "2021"
+description = "ZeroLaunch third-party currency converter plugin (real-time rates, multi-currency panel)."
+license = "Apache-2.0"
+
+[dependencies]
+zerolaunch-plugin-sdk-rust = "0.2.4"
+zerolaunch-plugin-api = "0.2.8"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+async-trait = "0.1"
+tokio = { version = "1", features = ["full"] }
+tracing = "0.1"
+reqwest = { version = "0.12", default-features = false, features = [
+    "rustls-tls",
+    "gzip",
+    "brotli",
+    "json",
+] }
+
+# 独立于宿主 workspace（插件为独立分发包）
+[workspace]

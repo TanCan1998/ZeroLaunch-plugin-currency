@@ -1,0 +1,41 @@
+{
+  "name": "Currency Converter",
+  "description": "Real-time currency conversion: multi-currency panel, type an amount in any row and the others follow, choose which currencies to show, refreshes every minute while open",
+  "groups": {
+    "basic": "Basics",
+    "refresh": "Refresh"
+  },
+  "fields": {
+    "currencies": {
+      "label": "Currencies",
+      "desc": "Currencies shown in the panel and converted against each other (the first one is the default base)",
+      "note": "Up to 12 entries; the panel can add/remove temporary rows, use this list for permanent changes"
+    },
+    "refresh": {
+      "label": "Auto refresh",
+      "desc": "Fetch the latest rates periodically while the panel is open"
+    },
+    "interval": {
+      "label": "Refresh interval (seconds)",
+      "desc": "Auto refresh period, 60 seconds by default",
+      "note": "Yahoo quotes are minute-level; the fallback sources update daily"
+    }
+  },
+  "sourceUnknown": "unknown source",
+  "panelTitle": "Currency",
+  "panelRetry": "Retry",
+  "panelAdd": "Add currency",
+  "panelReset": "Use settings list",
+  "panelRefresh": "Refresh",
+  "panelEmpty": "No currency to convert, pick some in the plugin settings",
+  "panelLoading": "Loading rates…",
+  "panelPlaceholder": "0",
+  "panelRemove": "Remove for this session",
+  "panelNoRate": "No rate available",
+  "panelBase": "Base currency: other rows convert from this amount",
+  "panelLive": "live",
+  "panelUpdated": "updated {time}",
+  "panelRefreshFailed": "Refresh failed: {message}",
+  "panelHintMain": "Type an amount in any row and the others follow; rows tagged live come from Yahoo quotes",
+  "panelHintExit": "exit"
+}
