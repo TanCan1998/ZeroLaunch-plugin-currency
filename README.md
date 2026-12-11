@@ -1,7 +1,7 @@
 # ZeroLaunch 汇率换算插件（多币种 · 实时）
 
 [![Release](https://img.shields.io/github/v/release/TanCan1998/ZeroLaunch-plugin-currency?style=flat-square&logo=github&label=release)](https://github.com/TanCan1998/ZeroLaunch-plugin-currency/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/TanCan1998/ZeroLaunch-plugin-currency/total?style=flat-square&logo=github&label=downloads)](https://github.com/TanCan1998/ZeroLaunch-plugin-currency/releases)
+[![Downloads](https://img.shields.io/github/downloads/TanCan1998/ZeroLaunch-plugin-currency/total?style=flat-square&logo=github&label=downloads&cacheSeconds=600)](https://github.com/TanCan1998/ZeroLaunch-plugin-currency/releases)
 [![CI](https://img.shields.io/github/actions/workflow/status/TanCan1998/ZeroLaunch-plugin-currency/ci.yml?style=flat-square&logo=githubactions&logoColor=white&label=ci)](https://github.com/TanCan1998/ZeroLaunch-plugin-currency/actions/workflows/ci.yml)
 [![License](https://img.shields.io/github/license/TanCan1998/ZeroLaunch-plugin-currency?style=flat-square&label=license)](./LICENSE-APACHE)
 [![Stars](https://img.shields.io/github/stars/TanCan1998/ZeroLaunch-plugin-currency?style=flat-square&logo=github&label=stars)](https://github.com/TanCan1998/ZeroLaunch-plugin-currency/stargazers)
