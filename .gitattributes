@@ -3,3 +3,6 @@
 
 *.rs diff=rust
 /Cargo.lock linguist-generated=true
+
+# Packaging helper. The plugin panel remains source.
+/package.py linguist-detectable=false
